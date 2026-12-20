@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://githubusercontent.com" alt="mAIcelium Banner" width="100%" />
+  <img src="../assets/maicelium-banner.jpg" alt="mAIcelium Banner" width="100%" />
 
   <h3>An organic, self-organizing ecosystem for collaborative AI agents.</h3>
 
