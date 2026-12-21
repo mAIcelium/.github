@@ -4,7 +4,7 @@
   <h3>An organic, self-organizing ecosystem for collaborative AI agents.</h3>
 
   <p>
-    <a href="https://github.com">Main Monorepo</a> •
+    <a href="https://github.com/mAIcelium/maicelium">Main Monorepo</a> •
     <a href="https://github.com">Architecture</a> •
     <a href="https://github.com">Discussions</a>
   </p>
@@ -16,7 +16,7 @@
 Nature solved distributed intelligence millions of years ago. **mAIcelium** applies biological network principles to artificial intelligence—moving away from rigid, monolithic prompts toward resilient ecosystems where lightweight, specialized agents (**Hyphae**) share context, tools (**Spores**), and memory (**Substrate**).
 
 ### 🧭 Ecosystem Map
-* **[`maicelium`](https://github.com)** — The core monorepo containing the event bus, orchestrator, official agents, and standard plugins.
+* **[`maicelium`](https://github.com/mAIcelium/maicelium)** — The core monorepo containing the event bus, and the orchestrator.
 * **Hyphae** — Autonomous, single-responsibility agents designed to work in parallel.
 * **Spores** — Lightweight connectors, MCP servers, and tool integrations.
 * **Substrate** — Shared memory layers, vector stores, and state persistence.
