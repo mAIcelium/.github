@@ -26,3 +26,5 @@ Nature solved distributed intelligence millions of years ago. **mAIcelium** appl
 <div align="center">
   <sub>Built in the open. Contributions and new spores are always welcome.</sub>
 </div>
+
+<div align="center">https://github.com/user-attachments/assets/9a48c17f-cc90-4977-b308-a228b9f526bb</div>
